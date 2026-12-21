@@ -1,0 +1,122 @@
+[
+  {
+    "file": "README.md",
+    "title": "Digital Communications: Fundamentals and Applications",
+    "part": "Overview"
+  },
+  {
+    "file": "ch01.md",
+    "title": "01. A vocabulary for links and waveforms",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch02.md",
+    "title": "02. Turning information into pulses",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch03.md",
+    "title": "03. Receiver decisions at baseband",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch04.md",
+    "title": "04. Carrier-modulated signaling and detection",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch05.md",
+    "title": "05. Accounting for link performance",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch06.md",
+    "title": "06. Redundancy for noisy blocks",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch07.md",
+    "title": "07. Decoding codes with memory",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch08.md",
+    "title": "08. Correcting bursts and sharing confidence",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch09.md",
+    "title": "09. Choosing a link operating point",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch10.md",
+    "title": "10. Aligning a digital receiver",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch11.md",
+    "title": "11. Sharing the link",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch12.md",
+    "title": "12. Wideband signaling in shared channels",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch13.md",
+    "title": "13. Compressing source representations",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch14.md",
+    "title": "14. Defending the message path",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch15.md",
+    "title": "15. Design under a changing propagation channel",
+    "part": "Chapters"
+  },
+  {
+    "file": "chA.md",
+    "title": "Appendix A. Fourier reasoning for signals",
+    "part": "Appendices"
+  },
+  {
+    "file": "chB.md",
+    "title": "Appendix B. Decisions under uncertainty",
+    "part": "Appendices"
+  },
+  {
+    "file": "chC.md",
+    "title": "Appendix C. Noise at a correlator output",
+    "part": "Appendices"
+  },
+  {
+    "file": "chD.md",
+    "title": "Appendix D. Working identities",
+    "part": "Appendices"
+  },
+  {
+    "file": "chE.md",
+    "title": "Appendix E. Continuous and discrete filter models",
+    "part": "Appendices"
+  },
+  {
+    "file": "chF.md",
+    "title": "Appendix F. A notation reading checklist",
+    "part": "Appendices"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable examples",
+    "part": "Companion"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Sources and edition checks",
+    "part": "Companion"
+  }
+]
